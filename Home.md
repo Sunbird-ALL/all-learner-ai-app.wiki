@@ -1,1 +1,1 @@
-Welcome to the Assisted language learning wiki!
+Welcome to the Assisted language learning (ALL) wiki!
